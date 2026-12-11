@@ -54,7 +54,7 @@ IBM AltoroJ
 		<!-- To modify account information do not connect to SQL source directly.  Make all changes
 		through the admin page. -->
 		
-		<h1>Account History - <%=accountName%></h1>
+		<h1>Account History - <%=org.apache.commons.lang3.StringEscapeUtils.escapeHtml4(accountName)%></h1>
 		
 		<table width="590" border="0">
 		  <tr>

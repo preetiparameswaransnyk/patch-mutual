@@ -41,7 +41,7 @@ IBM AltoroJ
 		
 		<p>No results were found for the query:<br /><br />
 		
-		<%= query %>
+		<%= org.apache.commons.lang3.StringEscapeUtils.escapeHtml4(query) %>
 		
 		</div>    
     </td>	
